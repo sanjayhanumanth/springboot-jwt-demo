@@ -18,7 +18,6 @@ import org.springframework.context.annotation.Configuration;
                 description = "REST API with JWT Authentication",
                 contact = @Contact(name = "Demo", email = "demo@example.com")
         ),
-        servers = @Server(url = "http://localhost:8071", description = "Local Server"),
         security = @SecurityRequirement(name = "bearerAuth")
 )
 @SecurityScheme(
